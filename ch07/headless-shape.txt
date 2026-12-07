@@ -1,0 +1,3 @@
+{"type":"status","phase":"step_start"}
+{"type":"tool_call","tool":"read"}
+{"type":"final","reason":{"kind":"completed"}}

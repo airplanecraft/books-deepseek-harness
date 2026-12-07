@@ -1,0 +1,7 @@
+.env
+node_modules/
+dsh-home/
+.dsh-home/
+.dsh-home-*/
+workspace/
+out/

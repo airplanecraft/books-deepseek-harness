@@ -1,0 +1,25 @@
+{
+  "name": "books-deepseek-harness",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": "^24.22.3 || >=26.13.1"
+  },
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "test": "node --test 'tests/*.test.ts'"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.2.3-alpha.3",
+    "@deepseek-ai/dsh-sdk-client": "0.2.3-alpha.3"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "koffi",
+      "node-pty",
+      "protobufjs",
+      "dsh-subprocess-local",
+      "@deepseek-ai/dsh-subprocess-local"
+    ]
+  }
+}

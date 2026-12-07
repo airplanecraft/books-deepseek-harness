@@ -1,0 +1,5 @@
+# The team board is off for new sessions. This patch layer turns it on for the sessions this book starts.
+# Book: Chapter 10, section 10.4
+- id: agent-team
+  config:
+    defaultEnabled: true
